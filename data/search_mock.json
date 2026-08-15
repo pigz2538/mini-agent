@@ -1,0 +1,26 @@
+{
+  "武汉天气": {
+    "title": "武汉今日天气",
+    "snippet": "武汉今天阵雨，气温 26-31℃，体感闷热，出行请携带雨伞。"
+  },
+  "武汉": {
+    "title": "武汉",
+    "snippet": "武汉今日阵雨转阴，气温 26-31℃。"
+  },
+  "长沙天气": {
+    "title": "长沙今日天气",
+    "snippet": "长沙今天晴，气温 24-30℃，适合外出活动。"
+  },
+  "长沙": {
+    "title": "长沙",
+    "snippet": "长沙今日晴到多云，气温 24-30℃。"
+  },
+  "DeepSeek Agent": {
+    "title": "DeepSeek Agent 简介",
+    "snippet": "DeepSeek 提供了 OpenAI 兼容的 Chat Completions API，支持原生 tool calling。"
+  },
+  "MiniAgent Runtime": {
+    "title": "MiniAgent Runtime",
+    "snippet": "从零实现的 event-driven, stateful, tool-using Agent Runtime，不依赖现成 Agent 框架。"
+  }
+}
